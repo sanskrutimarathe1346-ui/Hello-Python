@@ -1,0 +1,7 @@
+price,volume,trend,decision
+100,2000,up,BUY
+120,1500,up,BUY
+90,3000,down,SELL
+80,2500,down,SELL
+110,1000,stable,HOLD
+105,1200,stable,HOLD

@@ -1,0 +1,10 @@
+A={3,9,6,4,8}
+print("Set=",A)
+A.add(5)
+print("Set=",A)
+A.add((1,2))
+print("Set=",A)
+A.remove(6)
+print("Set=",A)
+print('pop=',A.pop())
+print("Set=",A)
